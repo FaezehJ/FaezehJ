@@ -1,7 +1,10 @@
-- 👋 Hi, I’m @FaezehJ. I am an Information Technology librarian at Meford Public Library => https://sites.google.com/view/mlisportfolio-faezehjahanshiri/mlis-eportfolio?authuser=0
-- 👀 I’m interested in learning new technology in the field of computer science, machine learning, and generative AI for educational advancments.
-- 💞️ I have earned a full-stack developer certificatea from TT&S. I recommend it to everyone who wants to understand the foundations of programming!
+- 👋 Hi, I’m @FaezehJ. I am a Technology librarian at Medford Public Library.
+- 👀My interests lie in exploring emerging technologies in computer science, with a particular focus on machine learning and generative AI, and their applications in advancing
+  educational practices, enhancing learning experiences, and fostering innovation in education.
+- I earned my Full-Stack Developer Certificate from TT&S in 2023. It was a challenging yet fun and incredibly rewarding learning journey. I wholeheartedly recommend the program
+  to anyone looking to gain a strong foundation in programming and explore the exciting world of software development!
 - 📫 You can reach me by email: faezeh.jahanshiri@gmail.com
+- => https://sites.google.com/view/mlisportfolio-faezehjahanshiri/mlis-eportfolio?authuser=0
 
 <!---
 FaezehJ/FaezehJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
